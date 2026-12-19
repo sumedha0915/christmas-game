@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Santa &amp; Banta: Christmas Gift Rush</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800&family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- High-Resolution Landing Page (Clean Artwork + Vector Typography & Button) -->
+  <section id="landingScreen" class="landing-screen" aria-label="Santa and Banta: Christmas Gift Rush">
+    <img src="landing-hd.png" alt="" class="landing-bg" draggable="false" />
+    <canvas id="landingSnow" class="landing-snow" aria-hidden="true"></canvas>
+
+    <div class="landing-hero">
+      <div class="hero-kicker">NORTH POLE EXPRESS</div>
+
+      <!-- Resolution-Independent Vector Title with Snow Caps -->
+      <div class="hero-title-wrap" role="heading" aria-level="1" aria-label="Santa and Banta">
+        <svg class="hero-title-svg" viewBox="0 0 960 128" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs>
+            <linearGradient id="goldTitleGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#fff8d6" />
+              <stop offset="32%" stop-color="#f7dc8c" />
+              <stop offset="68%" stop-color="#ddb052" />
+              <stop offset="100%" stop-color="#f3cd74" />
+            </linearGradient>
+            <linearGradient id="snowCapGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#ffffff" />
+              <stop offset="70%" stop-color="#eef5ff" />
+              <stop offset="100%" stop-color="#cfe0f7" />
+            </linearGradient>
+            <filter id="titleShadow" x="-10%" y="-20%" width="120%" height="150%">
+              <feDropShadow dx="0" dy="5" stdDeviation="6" flood-color="#0b0d1f" flood-opacity="0.72" />
+              <feDropShadow dx="0" dy="0" stdDeviation="12" flood-color="#f6cc68" flood-opacity="0.22" />
+            </filter>
+          </defs>
+
+          <!-- Main Embossed Gold Serif Lettering -->
+          <text
+            x="480"
+            y="96"
+            text-anchor="middle"
+            font-family="'Cinzel', Georgia, 'Times New Roman', serif"
+            font-size="94"
+            font-weight="800"
+            letter-spacing="4"
+            fill="url(#goldTitleGrad)"
+            stroke="#7d5318"
+            stroke-width="1.4"
+            paint-order="stroke fill"
+            filter="url(#titleShadow)"
+          >SANTA &amp; BANTA</text>
+
+          <!-- Subtle Hand-Crafted Vector Snow Caps on Letter Tops -->
+          <g fill="url(#snowCapGrad)" opacity="0.95">
+            <!-- S -->
+            <path d="M97,29 C104,22 121,21 130,27 C134,30 130,34 124,33 C115,31 106,32 100,34 C95,35 94,32 97,29 Z" />
+            <!-- A -->
+            <path d="M167,27 C173,22 183,22 188,27 C191,31 186,34 181,33 C176,32 172,33 168,32 C164,31 165,29 167,27 Z" />
+            <!-- N -->
+            <path d="M225,27 C232,23 243,23 248,28 C250,31 245,33 240,32 C234,31 228,33 224,31 Z" />
+            <!-- T -->
+            <path d="M294,26 C309,21 335,21 350,26 C355,28 353,33 347,33 C333,31 312,31 298,33 C292,33 290,28 294,26 Z" />
+            <!-- A -->
+            <path d="M377,27 C383,22 393,22 398,27 C401,31 396,34 391,33 C386,32 382,33 378,32 Z" />
+            <!-- B -->
+            <path d="M541,26 C552,22 570,22 581,27 C585,30 581,34 575,33 C564,31 551,31 543,33 C538,33 537,28 541,26 Z" />
+            <!-- A -->
+            <path d="M617,27 C623,22 633,22 638,27 C641,31 636,34 631,33 C626,32 622,33 618,32 Z" />
+            <!-- N -->
+            <path d="M674,27 C681,23 692,23 697,28 C699,31 694,33 689,32 C683,31 677,33 673,31 Z" />
+            <!-- T -->
+            <path d="M742,26 C757,21 783,21 798,26 C803,28 801,33 795,33 C781,31 760,31 746,33 C740,33 738,28 742,26 Z" />
+            <!-- A -->
+            <path d="M824,27 C830,22 840,22 845,27 C848,31 843,34 838,33 C833,32 829,33 825,32 Z" />
+          </g>
+        </svg>
+      </div>
+
+      <div class="hero-subtitle">CHRISTMAS GIFT RUSH</div>
+
+      <!-- Ornate Vector Crimson & Gold Launch Button -->
+      <button id="playBtn" class="ornate-launch-btn" type="button" aria-label="Launch Sleigh">
+        <svg class="btn-frame-svg" viewBox="0 0 340 74" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs>
+            <linearGradient id="btnCrimson" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#a82028" />
+              <stop offset="50%" stop-color="#83151d" />
+              <stop offset="100%" stop-color="#610e15" />
+            </linearGradient>
+            <linearGradient id="btnGold" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#fae19a" />
+              <stop offset="50%" stop-color="#d59e3c" />
+              <stop offset="100%" stop-color="#f7da88" />
+            </linearGradient>
+          </defs>
+          <!-- Outer pointed ribbon shape -->
+          <path
+            d="M24,6 L316,6 L334,37 L316,68 L24,68 L6,37 Z"
+            fill="url(#btnCrimson)"
+            stroke="url(#btnGold)"
+            stroke-width="2.6"
+          />
+          <!-- Inner delicate gold filigree line -->
+          <path
+            d="M28,12 L312,12 L327,37 L312,62 L28,62 L13,37 Z"
+            fill="none"
+            stroke="rgba(250, 225, 154, 0.55)"
+            stroke-width="1.2"
+          />
+          <!-- Side diamond accents -->
+          <polygon points="16,37 21,33 26,37 21,41" fill="#fae19a" />
+          <polygon points="314,37 319,33 324,37 319,41" fill="#fae19a" />
+        </svg>
+        <span class="btn-label">
+          <span>LAUNCH SLEIGH</span>
+          <svg class="btn-arrow-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="4" y1="12" x2="19" y2="12"></line>
+            <polyline points="13 6 19 12 13 18"></polyline>
+          </svg>
+        </span>
+      </button>
+    </div>
+  </section>
+
+  <!-- Game Screen (Hidden until Launch Sleigh is clicked) -->
+  <div id="gameShell" class="cabinet-wrap hidden">
+    <!-- Festive Fairy Light Garland -->
+    <div class="garland" aria-hidden="true">
+      <span class="bulb b-red"></span>
+      <span class="bulb b-gold"></span>
+      <span class="bulb b-green"></span>
+      <span class="bulb b-cream"></span>
+      <span class="bulb b-red"></span>
+      <span class="bulb b-gold"></span>
+      <span class="bulb b-green"></span>
+      <span class="bulb b-cream"></span>
+      <span class="bulb b-red"></span>
+      <span class="bulb b-gold"></span>
+      <span class="bulb b-green"></span>
+      <span class="bulb b-cream"></span>
+      <span class="bulb b-red"></span>
+    </div>
+
+    <div class="arcade-frame">
+      <!-- Top Brass & Pine Dashboard -->
+      <header class="dashboard" aria-label="Game Dashboard">
+        <div class="dash-left">
+          <div class="meter-box">
+            <span class="meter-label">SCORE</span>
+            <span id="scoreVal" class="meter-num">0000</span>
+          </div>
+          <div class="meter-box best-box">
+            <span class="meter-label">RECORD</span>
+            <span id="bestVal" class="meter-num">0000</span>
+          </div>
+          <div class="stage-sign">
+            <span class="sign-tag">NIGHT</span>
+            <span id="levelVal" class="sign-num">1</span>
+          </div>
+        </div>
+
+        <div class="dash-center">
+          <div id="comboBadge" class="combo-stamp hidden">x2 STREAK!</div>
+          <div id="powerupBar" class="powerup-rack"></div>
+        </div>
+
+        <div class="dash-right">
+          <div id="heartsVal" class="life-rack" aria-label="Lives"></div>
+          <div class="switch-bank">
+            <button id="musicBtn" class="brass-btn" title="Toggle Jingle Music" aria-label="Toggle Jingle Music">♪</button>
+            <button id="sfxBtn" class="brass-btn" title="Toggle Sound Effects" aria-label="Toggle Sound Effects">🔊</button>
+            <button id="pauseBtn" class="brass-btn" title="Pause (P)" aria-label="Pause Game">❚❚</button>
+          </div>
+        </div>
+      </header>
+
+      <!-- Main Game Viewport -->
+      <main class="viewport">
+        <canvas id="gameCanvas" width="900" height="600"></canvas>
+
+        <!-- Comic Panel Speech Bubble -->
+        <div id="banterBox" class="comic-bubble hidden" aria-live="polite">
+          <div id="banterAvatar" class="bubble-avatar">S</div>
+          <div class="bubble-body">
+            <div id="banterSpeaker" class="bubble-name">SANTA</div>
+            <div id="banterText" class="bubble-line">Ho Ho Oye! Catch the gifts, Banta!</div>
+          </div>
+        </div>
+
+        <!-- Pause Overlay -->
+        <section id="pauseOverlay" class="overlay hidden">
+          <div class="ticket-modal">
+            <div class="ticket-kicker">SLEIGH PARKED</div>
+            <h2>Chai Break!</h2>
+            <p class="ticket-note">Santa &amp; Banta stopped at a rooftop stall to warm up.</p>
+            <div class="ticket-actions">
+              <button id="resumeBtn" class="launch-btn" type="button">RESUME RIDE</button>
+              <button id="restartFromPauseBtn" class="parchment-btn" type="button">RESTART</button>
+              <button id="homeFromPauseBtn" class="parchment-btn" type="button">TITLE</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- Game Over Overlay -->
+        <section id="gameOverOverlay" class="overlay hidden">
+          <div class="ticket-modal receipt-modal">
+            <div class="ticket-kicker">DELIVERY LOG COMPLETE</div>
+            <h2>Ho Ho... Whoops!</h2>
+            <p id="finalJoke" class="receipt-joke"></p>
+
+            <div class="receipt-grid">
+              <div class="receipt-cell">
+                <span>FINAL SCORE</span>
+                <strong id="finalScore">0</strong>
+              </div>
+              <div class="receipt-cell">
+                <span>BEST RECORD</span>
+                <strong id="finalBest">0</strong>
+              </div>
+              <div class="receipt-cell">
+                <span>GIFTS CAUGHT</span>
+                <strong id="finalGifts">0</strong>
+              </div>
+              <div class="receipt-cell">
+                <span>TOP STREAK</span>
+                <strong id="finalCombo">x1</strong>
+              </div>
+            </div>
+
+            <div class="ticket-actions">
+              <button id="playAgainBtn" class="launch-btn" type="button">RIDE AGAIN ➜</button>
+              <button id="homeFromOverBtn" class="parchment-btn" type="button">TITLE</button>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <!-- Mobile / Touch Deck -->
+    <footer class="touch-deck">
+      <button id="leftTouchBtn" class="deck-btn" aria-label="Move Left">◀ LEFT</button>
+      <button id="fireTouchBtn" class="deck-btn deck-fire" aria-label="Throw Snowball">❄️ THROW</button>
+      <button id="rightTouchBtn" class="deck-btn" aria-label="Move Right">RIGHT ▶</button>
+    </footer>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
